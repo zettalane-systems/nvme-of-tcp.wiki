@@ -86,4 +86,4 @@ Summary
 -------
 
 MayaScale is a high-performance shared storage solution for applications demanding more performance than what is available from other Cloud native block storages.  
-Thanks for reading, now time to head over to [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/zettalane_systems-5254599.mayascale-cloud?tab=Overview) and deploy MayaScale Data Platform to experience NVMe over Fabric yourself!
+Thanks for reading, now time to head over to [ZettaLane Marketplace](https://www.zettalane.com/downloads.html) and deploy MayaScale Data Platform to experience NVMe over Fabric yourself!
