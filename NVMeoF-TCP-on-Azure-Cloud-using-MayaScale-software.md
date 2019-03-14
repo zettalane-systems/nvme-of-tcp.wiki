@@ -9,11 +9,11 @@ In this post we will find out how simple it is to setup NVMe Fabric over TCP on 
 **The Lsv2-series VMs** are available in the following sizes in the following regions: West US 2, East US, East US 2, West Europe, and SE Asia.
 
 
-**MayaScale Cloud Data Platform** provides high-Performance shared storage using NVMe Fabric over TCP, that can readily deployed from [Azure Marketplace](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/zettalane_systems-5254599.mayascale-cloud?tab=Overview).
+**MayaScale Cloud Data Platform** provides high-Performance shared storage using NVMe Fabric over TCP, that can readily deployed from [Azure Marketplace](https://www.zettalane.com/downloads.html).
 
   
 
-1.  Deploy [MayaScale Cloud Data Platform](https://azuremarketplace.microsoft.com/en-us/marketplace/apps/zettalane_systems-5254599.mayascale-cloud?tab=Overview) from Azure Marketplace and configure it to use L8s\_v2, which comes with 1.92 TB of NVMe storage.
+1.  Deploy [MayaScale Cloud Data Platform](https://www.zettalane.com/downloads.html) from Azure Marketplace and configure it to use L8s\_v2, which comes with 1.92 TB of NVMe storage.
 2.  For clients we can deploy compute optimized VM of type Standard F8s (8 vcpus, 16 GB memory) running Centos 7.5
 3.  Connect to the Mayascale server using SSH and make sure the NVMe disk is available.
     
